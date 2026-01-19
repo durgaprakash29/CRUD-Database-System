@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Database System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>📚 Student Database</h2>
+</header>
+
+<section class="container">
+
+  <div class="form-box">
+    <h3>Add / Edit Student</h3>
+
+    <input id="name" placeholder="Student Name">
+    <input id="roll" placeholder="Roll Number">
+    <input id="dept" placeholder="Department">
+
+    <button onclick="save()">Save</button>
+    <input type="hidden" id="editIndex">
+  </div>
+
+  <div class="table-box">
+    <h3>Student Records</h3>
+
+    <input id="search" placeholder="Search..." onkeyup="search()">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Roll</th>
+          <th>Dept</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="data"></tbody>
+    </table>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
